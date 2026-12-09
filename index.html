@@ -27,6 +27,10 @@
     .process-list li { margin:.5rem 0; }
     .placeholder { border:1px dashed rgba(255,255,255,.35); padding:1.25rem; color:rgba(255,255,255,.65); text-align:center; font-size:.85rem; }
     .section-kicker { color:#c69b65; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; margin-bottom:.4rem; }
+    .iteration-overview a { border-bottom:0; display:block; }
+    .iteration-overview .placeholder { min-height:8rem; display:flex; flex-direction:column; justify-content:center; line-height:1.6; transition:background .2s ease,border-color .2s ease; }
+    .iteration-overview a:hover .placeholder { background:rgba(255,255,255,.06); border-color:rgba(255,255,255,.65); }
+    .iteration-overview strong { color:#fff; letter-spacing:.08em; text-transform:uppercase; }
     @media screen and (max-width: 640px) { .portfolio-grid { grid-template-columns:1fr; } }
   </style>
 </head>
@@ -36,20 +40,17 @@
       <div class="logo"><span class="icon fa-eye"></span></div>
       <div class="content">
         <div class="inner">
-          <p class="portfolio-intro">DES 255 · Integrative Design Studio I · Fall 2026</p>
-          <h1>Isaiah Carrillo</h1>
-          <p class="portfolio-lede">For this project, I’m looking at what it feels like to be <strong>overwhelmed</strong> and how I can show that feeling through pressure, clutter, and crowded spaces.</p>
-          <p class="portfolio-meta">Research · Experiments · What changed · What I learned</p>
+          <h1>DES 255: Integrative Design Studio I</h1>
+          <h3>OVERWHELMED</h3>
+          <p class="portfolio-lede">I’m Isaiah Carrillo. This portfolio follows how I explored feeling overwhelmed through abstract compositions, layering, texture, and visual clutter in Fall 2026.</p>
         </div>
       </div>
       <nav>
         <ul>
           <li><a href="#research">Research</a></li>
-          <li><a href="#library">Visual Library</a></li>
-          <li><a href="#iteration1">Iteration 1</a></li>
-          <li><a href="#iteration2">Iteration 2</a></li>
-          <li><a href="#iteration3">Iteration 3</a></li>
-          <li><a href="#archive">Archive</a></li>
+          <li><a href="#work">Iterations</a></li>
+          <li><a href="#archive">Process Archive</a></li>
+          <li><a href="#reflection">Reflection</a></li>
         </ul>
       </nav>
     </header>
@@ -89,6 +90,17 @@
         <p>Density · Compression · Repetition · Overlap · Containment · Tension · Noise · Crowding · Fragmentation · Scale · Rhythm · Saturation · Disruption · Layering · Restriction</p>
         <h3>Research credits</h3>
         <p>I’ll add the links and credits for the references I use here, next to the images when possible.</p>
+      </article>
+
+      <article id="work">
+        <h2 class="major">Iterations</h2>
+        <p>Here are the three stages of my project. I’m still working on Iteration 3, so that section will be updated once it’s finished.</p>
+        <div class="portfolio-grid iteration-overview">
+          <a href="#iteration1"><div class="placeholder"><strong>Iteration 1</strong><br/>Layered shapes, eye imagery, and red-blue textures</div><span class="portfolio-caption">First exploration</span></a>
+          <a href="#iteration2"><div class="placeholder"><strong>Iteration 2</strong><br/>Gold and black, repeated lettering, and dense marks</div><span class="portfolio-caption">Further development</span></a>
+          <a href="#iteration3"><div class="placeholder"><strong>Iteration 3</strong><br/>Artwork coming soon</div><span class="portfolio-caption">Final development</span></a>
+        </div>
+        <p><a href="#iteration1">Iteration 1</a> · <a href="#iteration2">Iteration 2</a> · <a href="#iteration3">Iteration 3</a> · <a href="#archive">Process Archive</a> · <a href="#reflection">Reflection</a></p>
       </article>
 
       <article id="iteration1">
@@ -136,7 +148,7 @@
       </article>
 
       <article id="archive">
-        <h2 class="major">Archive + Documentation</h2>
+        <h2 class="major">Process Archive</h2>
         <p class="section-kicker">06 / Process Notes</p>
         <p>This is where I’ll keep the extra stuff that shows how the project came together.</p>
         <h3>Documentation to add</h3>
@@ -150,6 +162,15 @@
         <h3>Future considerations</h3>
         <p>What else could I try to show this emotion? How could pressure, clutter, and crowded space work together if I turned the project into a series or publication?</p>
         <p class="portfolio-meta">Portfolio in progress · DES 255 · Fall 2026</p>
+      </article>
+
+      <article id="reflection">
+        <h2 class="major">Reflection</h2>
+        <p>I’ll use this section to look back at how my project changed from the first version to the last. I want to explain what I learned from trying different shapes, colors, layers, and levels of visual clutter.</p>
+        <h3>What I learned</h3>
+        <p>Coming soon — I’ll add my own reflection after finishing Iteration 3 and reviewing the full series.</p>
+        <h3>What I might explore next</h3>
+        <p>I could keep experimenting with how much detail, repetition, and empty space I use to communicate overwhelmed.</p>
       </article>
     </div>
 
